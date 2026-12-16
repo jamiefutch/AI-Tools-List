@@ -59,6 +59,7 @@ List of AI tools for various tasks. This list is (obviously) not comprehensive.
 | Name | URL | Description |
 | ---------------------- | -------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
 | DocuWriter | [docuwriter.ai](https://docuwriter.ai) | Automatically generates code documentation and comments using AI. |
+| Health Vietnam | [github.com/healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) | Free 15-language CC BY 4.0 health directory, 41 browser-private clinical/nutrition calculators (16 core WHO Asia-Pacific tools), 5 SKILL.md agent skills, and zero-auth Remote MCP (https://healthvietnam.com/mcp). |
 | Mintlify | [mintlify.com](https://mintlify.com) | AI-powered documentation platform for writing, hosting, and managing API docs and developer guides. |
 
 ## 📋 Productivity & Workspace Tools
