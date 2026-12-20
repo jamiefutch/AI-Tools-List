@@ -85,6 +85,7 @@ List of AI tools for various tasks. This list is (obviously) not comprehensive.
 | Zapier AI | [zapier.com](https://zapier.com) | Connects apps and automates workflows using AI triggers. |
 | Zoho Zia | [zoho.com/zia](https://zoho.com/zia) | AI assistant for CRM, analytics, and business automation. |
 | Zoom AI Companion | [zoom.us](https://zoom.us) | AI meeting assistant for summaries, action items, and transcription. |
+| ReMynd | [remyndai.com](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. |
 
 ## 🎨 Design & Creativity Tools
 
