@@ -181,6 +181,7 @@ List of AI tools for various tasks. This list is (obviously) not comprehensive.
 | LmStudio.ai | [https://lmstudio.ai/](https://lmstudio.ai/) | Local environment for running and developing language models. |
 | OLLAMA | [https://ollama.com/search?q=code](https://ollama.com/search?q=code) | AI Tool |
 | OpenRouter | [https://openrouter.ai](https://openrouter.ai) | Aggregator for multiple AI models, free and paid tiers. |
+| MartLLM | [https://martllm.com](https://martllm.com) | Market of 1,400+ text, image, video and audio models over one OpenAI- and Anthropic-compatible API, with the price per call shown before it runs. Pay as you go. |
 | Together AI | [together.ai](https://together.ai) | Platform for training, fine-tuning, and running open-source models at scale. |
 
 ## 🔬 AI Research & Model Creators
