@@ -144,6 +144,7 @@ List of AI tools for various tasks. This list is (obviously) not comprehensive.
 | Rytr | [rytr.me](https://rytr.me) | AI writing assistant for blogs, emails, and ads. |
 | Scalenut | [scalenut.com](https://scalenut.com) | AI SEO and content marketing platform. |
 | ShortlyAI | [shortlyai.com](https://shortlyai.com) | AI writing assistant for long‑form content. |
+| Sofia | [sofia-post.com](https://www.sofia-post.com/en) | Drafts social captions from photos sent via WhatsApp and schedules approved posts. |
 | Sudowrite | [sudowrite.com](https://sudowrite.com) | AI tool for creative writing and storytelling. |
 | Texta.ai | [texta.ai](https://texta.ai) | AI content generator for articles and product descriptions. |
 | Thundercontent | [thundercontent.com](https://thundercontent.com) | AI writing tool for multilingual content creation. |
