@@ -116,6 +116,7 @@ List of AI tools for various tasks. This list is (obviously) not comprehensive.
 | Name | URL | Description |
 | -------------------------- | --------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
 | HeyGen | [heygen.com](https://heygen.com) | AI-powered talking avatar and video generation from text or scripts. |
+| LobbyClip | [lobbyclip.com](https://www.lobbyclip.com/) | Two-photo hotel-lobby duo videos; free layout previews and paid MP4 generation. |
 | Pika | [pika.art](https://pika.art) | AI video generation from text prompts and images. |
 | Synthesia | [synthesia.io](https://synthesia.io) | Create professional AI videos with digital avatars – no cameras or actors needed. |
 
